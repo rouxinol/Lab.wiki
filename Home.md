@@ -1,3 +1,3 @@
-Welcome to the Superconductor CPW Lab wiki!
+Welcome to the Superconducting CPW Lab wiki!
 
 
